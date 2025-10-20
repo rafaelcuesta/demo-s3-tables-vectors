@@ -1,0 +1,10 @@
+{
+  "buckets": {
+    "raw": "cuesta-demo-datalake-131578276461-20251020-raw",
+    "trusted": "cuesta-demo-datalake-131578276461-20251020-trusted",
+    "analytics": "cuesta-demo-datalake-131578276461-20251020-analytics"
+  },
+  "table_bucket_arn": null,
+  "vector_bucket": "cuesta-demo-datalake-131578276461-20251020-analytics",
+  "timestamp": "2025-10-20T00:08:10.619418"
+}
