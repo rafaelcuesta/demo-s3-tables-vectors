@@ -1,10 +1,10 @@
 {
   "buckets": {
-    "raw": "cuesta-demo-datalake-131578276461-20251020-raw",
-    "trusted": "cuesta-demo-datalake-131578276461-20251020-trusted",
-    "analytics": "cuesta-demo-datalake-131578276461-20251020-analytics"
+    "raw": "cuesta-demo-datalake-898423169247-20260124-raw",
+    "trusted": "cuesta-demo-datalake-898423169247-20260124-trusted",
+    "analytics": "cuesta-demo-datalake-898423169247-20260124-analytics"
   },
-  "table_bucket_arn": null,
-  "vector_bucket": "cuesta-demo-datalake-131578276461-20251020-analytics",
-  "timestamp": "2025-10-20T00:08:10.619418"
+  "table_bucket_arn": "arn:aws:s3tables:us-east-1:898423169247:bucket/cuesta-demo-datalake-898423169247-20260124-trusted-tables",
+  "vector_bucket": "cuesta-demo-datalake-898423169247-20260124-analytics",
+  "timestamp": "2026-01-24T14:12:10.889886"
 }

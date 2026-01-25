@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(C:UsersDellAppDataRoamingPythonPython312Scriptsaws-mfa.exe --help)",
+      "Bash(python -m aws_mfa:*)",
+      "Bash(PYTHONIOENCODING=utf-8 AWS_PROFILE=demo-s3-tables python:*)"
+    ]
+  }
+}
